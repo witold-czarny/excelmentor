@@ -9,24 +9,25 @@
 <style>
 :root{--ink:#172e2a;--muted:#60716c;--green:#167454;--green-dark:#125b43;--line:#dce5df;--paper:#fff;--bg:#f4f7f5;--soft:#eaf4ee;--shadow:0 10px 32px #1e3d2c0a;--radius:14px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #78bf98;outline-offset:3px}button:disabled{opacity:.5;cursor:default}header{background:#fff;border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:17px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:780;font-size:21px;letter-spacing:-.7px}.logo{width:37px;height:37px;background:var(--green-dark);border-radius:9px;color:white;display:grid;place-items:center;font-size:18px;font-weight:800;letter-spacing:-1px}.nav-note{font-size:12px;color:var(--muted);display:flex;gap:7px;align-items:center}.dot{width:8px;height:8px;border-radius:100%;background:#32a371}.page{max-width:1180px;margin:auto;padding:35px 28px 30px}.intro{margin-bottom:24px}.eyebrow{font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--green-dark);font-weight:750;margin:0 0 7px}h1{font-size:clamp(28px,4vw,40px);line-height:1.13;letter-spacing:-1.55px;margin:0 0 9px}h2,h3,p{margin:0}h2{font-size:21px;line-height:1.3;letter-spacing:-.5px}h3{font-size:15px}.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.side{padding:18px 15px;position:sticky;top:15px}.side h2{font-size:16px;margin:0 5px 12px}.side input{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#fafcfb;color:var(--ink);font-size:13px;margin-bottom:12px}.category{margin:11px 0 6px 6px;color:var(--muted);font-size:11px;font-weight:720;letter-spacing:.06em;text-transform:uppercase}.function-list{display:flex;flex-wrap:wrap;gap:5px}.fn{background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 8px;color:#40554c;font-size:12px;font-weight:650}.fn:hover,.fn.active{background:var(--soft);border-color:#9bc6ad;color:var(--green-dark)}.side-tip{border-top:1px solid var(--line);margin-top:16px;padding:12px 5px 0;font-size:12px;color:var(--muted)}.main{min-width:0;display:grid;gap:18px}.ask{padding:23px}.ask label{display:block;font-weight:740;font-size:17px;margin-bottom:9px}.query{display:flex;gap:9px;align-items:stretch}.query input{min-width:0;flex:1;background:#fbfcfb;border:1px solid #b9cbbf;border-radius:9px;padding:12px;color:var(--ink)}.primary{background:var(--green-dark);color:#fff;border:1px solid var(--green-dark);border-radius:9px;font-weight:700;padding:10px 17px;white-space:nowrap}.primary:hover{background:#0b4a34}.samples{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.sample{border:0;background:#f0f4f1;color:#3e554a;padding:6px 9px;font-size:12px;border-radius:6px;text-align:left}.sample:hover{background:#e2eee6}.feedback{color:#765015;background:#fff7e6;border:1px solid #ecd7a9;padding:12px;border-radius:8px;margin-top:12px}.feedback[hidden]{display:none}.feedback button{margin:5px 5px 0 0}.answer{padding:24px}.answer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:17px}.tag{color:var(--green);font-size:12px;font-weight:700;margin-bottom:3px}.titleline{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.titleline h2{font-size:27px;color:var(--green-dark)}.subtitle{font-size:14px;color:var(--muted)}.description{margin-top:8px;max-width:650px}.language{display:flex;align-items:center;gap:3px;border:1px solid var(--line);background:#f5f7f5;padding:3px;border-radius:8px;flex-shrink:0}.language button{border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:700;padding:5px 10px;border-radius:5px}.language button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #0001;color:var(--green-dark)}.formula-label{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--muted);gap:12px;margin-bottom:6px}.formula{background:#173b32;color:#e5f7eb;border-radius:9px;padding:12px 13px;display:flex;align-items:center;gap:12px}.formula code{font:600 14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;flex:1;min-width:0}.copy{background:#2b5748;border:1px solid #54806c;color:white;border-radius:6px;padding:7px 10px;font-size:12px;font-weight:650}.copy:hover{background:#386b57}.note{font-size:12px;color:var(--muted);margin:7px 0 17px}.workbench{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(180px,.8fr);gap:17px;align-items:start}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;gap:9px}.small{border:1px solid var(--line);background:white;border-radius:6px;padding:5px 9px;font-size:12px;color:var(--green-dark);font-weight:650}.sheet-wrap{overflow:auto;border:1px solid #d5e0d7;border-radius:8px}table{border-collapse:collapse;min-width:100%;font-size:13px}th,td{border-bottom:1px solid #e1e9e3;border-right:1px solid #e1e9e3;text-align:left;padding:0;vertical-align:middle}thead th,.rownum{background:#f0f4f1;color:#65796d;font-size:11px;font-weight:600;text-align:center;padding:5px 8px}.rownum{width:30px}.colhead{font-weight:700;background:#e4efe7;padding:8px;color:#284b39;white-space:nowrap}td:last-child,th:last-child{border-right:0}tr:last-child td,tr:last-child th{border-bottom:0}.cell{display:block;width:100%;min-width:76px;border:0;background:#fff;padding:8px;color:var(--ink);font-size:13px;border-radius:0}.cell:focus{outline:2px solid #83b89a;outline-offset:-2px;background:#f7fcf8}.cell.numeric{text-align:right;font-variant-numeric:tabular-nums}.result{border:1px solid #bcdac7;border-radius:9px;padding:16px;background:#eff8f1;min-height:110px}.result-label{font-size:12px;color:#466d55;font-weight:700}.result-value{font-size:clamp(22px,3vw,31px);font-weight:780;line-height:1.2;letter-spacing:-.8px;color:var(--green-dark);overflow-wrap:anywhere;white-space:pre-wrap;margin:8px 0}.result-detail{font-size:12px;color:#466d55}.steps{border-top:1px solid var(--line);margin-top:21px;padding-top:17px}.steps ol{margin:12px 0 0;padding:0;list-style:none;counter-reset:step;display:grid;gap:10px}.steps li{counter-increment:step;display:flex;align-items:baseline;gap:9px;font-size:14px}.steps li:before{content:counter(step);flex:0 0 25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--green-dark);font-weight:700;font-size:12px}.compat{font-size:12px;color:var(--muted);margin-top:15px;background:#f3f6f3;padding:10px 12px;border-radius:7px}.footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-top:24px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:850px){.shell{grid-template-columns:1fr}.side{position:static;order:2}.main{grid-row:1}.function-list{gap:7px}.side{padding:17px}.page{padding:25px 18px}.nav{padding:15px 18px}}@media(max-width:560px){.page{padding:20px 12px}.ask,.answer{padding:16px}.query{flex-direction:column}.workbench{grid-template-columns:1fr}.nav-note{font-size:10px}.brand{font-size:19px}.answer-top{flex-wrap:wrap}.formula code{font-size:12px}.formula{padding:10px}.intro p{font-size:14px}}
+.nav-controls{display:flex;align-items:center;gap:14px}.language button{white-space:nowrap}.fn{max-width:100%;overflow-wrap:anywhere}.formula-label{flex-wrap:wrap}.answer .copy{white-space:nowrap}.titleline h2{overflow-wrap:anywhere;max-width:100%}.answer-top>div{min-width:0}@media(max-width:600px){.nav-controls{gap:6px}.nav-note{display:none}.language button{padding:5px 8px}.formula-label{gap:3px}.titleline h2{font-size:23px}.formula .copy{white-space:normal}}
 </style>
 </head>
 <body>
-<header><div class="nav"><div class="brand"><span class="logo" aria-hidden="true">fx</span> ExcelMentor</div><div class="nav-note"><span class="dot"></span> Local · No account required</div></div></header>
+<header><div class="nav"><div class="brand"><span class="logo" aria-hidden="true">fx</span> ExcelMentor</div><div class="nav-controls"><div class="nav-note"><span class="dot"></span><span data-i="local"></span></div><div class="language" id="language" role="group"><button data-lang="PL" aria-pressed="false" title="Polski" aria-label="Polski">🇵🇱 PL</button><button data-lang="EN" aria-pressed="true" title="English" aria-label="English">🇬🇧 EN</button></div></div></div></header>
 <main class="page">
-<div class="intro"><p class="eyebrow">Spreadsheet assistant</p><h1>Find the right Excel formula.</h1><p class="muted">Describe your task, understand the solution and try it on an editable example.</p></div>
+<div class="intro"><p class="eyebrow" data-i="eyebrow"></p><h1 data-i="headline"></h1><p class="muted" data-i="intro"></p></div>
 <div class="shell">
-<aside class="panel side" aria-label="Function library"><h2>Function library <span id="count" class="muted" style="font-size:12px;font-weight:500"></span></h2><label class="sr-only" for="filter">Search functions</label><input id="filter" type="search" placeholder="Search functions…" autocomplete="off"><div id="library"></div><p class="side-tip">Choose a function to explore its formula and practice with live sample data.</p></aside>
+<aside class="panel side" id="side"><h2><span data-i="library"></span> <span id="count" class="muted" style="font-size:12px;font-weight:500"></span></h2><label class="sr-only" for="filter" data-i="search"></label><input id="filter" type="search" autocomplete="off"><div id="library"></div><p class="side-tip" data-i="sideTip"></p></aside>
 <div class="main">
-<section class="panel ask"><form id="ask-form"><label for="query">What do you want to do in Excel?</label><div class="query"><input id="query" placeholder="e.g. Sum sales for Poland" maxlength="250" required autocomplete="off"><button type="submit" class="primary">Find formula</button></div></form><div class="samples" aria-label="Example questions"><button class="sample" data-query="Sum sales for Poland">Sum sales by country</button><button class="sample" data-query="Look up a product price">Look up a price</button><button class="sample" data-query="Remove extra spaces">Clean text</button><button class="sample" data-query="If sales exceed target">Check a condition</button></div><div id="feedback" class="feedback" role="status" hidden></div></section>
+<section class="panel ask"><form id="ask-form"><label for="query" data-i="question"></label><div class="query"><input id="query" maxlength="250" required autocomplete="off"><button type="submit" class="primary" data-i="find"></button></div></form><div class="samples" id="samples"><button class="sample" data-example="0"></button><button class="sample" data-example="1"></button><button class="sample" data-example="2"></button><button class="sample" data-example="3"></button></div><div id="feedback" class="feedback" role="status" hidden></div></section>
 <section class="panel answer" aria-labelledby="function-name">
-<div class="answer-top"><div><p class="tag" id="recommendation">Suggested function</p><div class="titleline"><h2 id="function-name"></h2><span class="subtitle" id="function-subtitle"></span></div><p class="description" id="description"></p></div><div class="language" aria-label="Formula language"><button data-lang="EN" aria-pressed="true" title="English Excel">EN</button><button data-lang="PL" aria-pressed="false" title="Polish Excel">PL</button></div></div>
-<div class="formula-label"><span>Example formula</span><span id="syntax-language">English Excel · comma separator</span></div><div class="formula"><code id="formula"></code><button class="copy" id="copy">Copy formula</button></div><p class="note">This formula uses the sample cells below. Replace those references and criteria to fit your own spreadsheet. <span id="copy-status" role="status"></span></p>
-<div class="workbench"><div><div class="section-title"><h3>Interactive example</h3><button class="small" id="reset">Reset data</button></div><div class="sheet-wrap"><table id="sheet" aria-label="Editable example spreadsheet"></table></div><p class="note" style="margin-bottom:0">Edit any data cell to recalculate the example.</p></div><div class="result" aria-live="polite"><p class="result-label">Calculated result</p><div id="result" class="result-value"></div><p class="result-detail" id="result-detail"></p></div></div>
-<div class="steps"><h3>How to use it in Excel</h3><ol id="steps"></ol><p id="compat" class="compat"></p></div>
+<div class="answer-top"><div><p class="tag" id="recommendation"></p><div class="titleline"><h2 id="function-name"></h2><span class="subtitle" id="function-subtitle"></span></div><p class="description" id="description"></p></div></div>
+<div class="formula-label"><span data-i="formulaLabel"></span><span id="syntax-language"></span></div><div class="formula"><code id="formula"></code><button class="copy" id="copy"></button></div><p class="note"><span data-i="formulaNote"></span> <span id="copy-status" role="status"></span></p>
+<div class="workbench"><div><div class="section-title"><h3 data-i="example"></h3><button class="small" id="reset" data-i="reset"></button></div><div class="sheet-wrap"><table id="sheet"></table></div><p class="note" style="margin-bottom:0" data-i="edit"></p></div><div class="result" aria-live="polite"><p class="result-label" data-i="result"></p><div id="result" class="result-value"></div><p class="result-detail" id="result-detail"></p></div></div>
+<div class="steps"><h3 data-i="steps"></h3><ol id="steps"></ol><p id="compat" class="compat"></p></div>
 </section>
 </div></div>
-<footer class="footer"><span>ExcelMentor 1.0 · Independent learning project · Not affiliated with Microsoft</span><span>Rule-based matching · No AI API · Sample data stays in your browser</span></footer>
+<footer class="footer"><span data-i="footer"></span><span data-i="privacy"></span></footer>
 </main>
 <script>
 "use strict";
@@ -72,6 +73,34 @@ fn("TRIM","USUŃ.ZBĘDNE.ODSTĘPY","Text operations","Remove extra spaces","Remo
 fn("CONCAT","ZŁĄCZ.TEKST","Text operations","Join text values","Joins multiple pieces of text into one string.","=CONCAT(A2,\" \",B2)","=ZŁĄCZ.TEKST(A2;\" \";B2)",["First name","Last name"],()=>[["Anna","Kowalska"]],r=>txt(r[0][0])+" "+txt(r[0][1]),["Select the first name in A2.","Insert a literal space between the values.","Add B2 using CONCAT."],["join text","combine text","combine names","full name","merge strings","concat","połącz tekst","połącz imię","imię i nazwisko"],"CONCAT requires a supported recent Excel version; older versions can use the & operator."),
 fn("UNIQUE","UNIKATOWE","Text operations","List distinct values","Returns a dynamic list containing each distinct value once.","=UNIQUE(A2:A5)","=UNIKATOWE(A2:A5)",["Country"],()=>[["Poland"],["Germany"],["Poland"],["France"]],r=>{const seen=new Set();return r.map(x=>x[0]).filter(v=>{const k=txt(v).toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).map(v=>blank(v)?0:v)},["Select an empty destination cell with room for results.","Use UNIQUE with the range A2:A5.","Press Enter; the resulting list spills into adjacent cells."],["unique","distinct","unique values","list without duplicates","unikat","unikalne","różne wartości"],"Requires a dynamic-array version, such as Microsoft 365 or Excel 2021+. Returns a new list; it does not delete source rows.")
 ];
+const POLISH_ALIASES={
+ SUM:["zsumować","suma wartości","oblicz sumę","dodaj wszystkie liczby","suma liczb","suma sprzedaży","sumowanie"],
+ AVERAGE:["oblicz średnią","średniej","średni","średnia arytmetyczna"],
+ MIN:["najmniejsza liczba","najniższa wartość","minimum","najmniej"],
+ MAX:["najwyższa wartość","największa liczba","maksimum","najwięcej"],
+ COUNT:["zlicz liczby","ile liczb","policz komórki z liczbami"],
+ COUNTA:["policz niepuste komórki","liczba niepustych","wypełnione komórki"],
+ ROUND:["zaokrąglić","zaokrąglij","zaokrąglenie","do dwóch miejsc po przecinku"],
+ IF:["jeżeli","jeśli","czy osiągnięto cel","sprawdź warunek","gdy","jeżeli wartość"],
+ AND:["oba warunki","wszystkie warunki","jednocześnie","warunki spełnione"],
+ OR:["dowolny warunek","co najmniej jeden warunek","jeden z warunków"],
+ IFERROR:["obsługa błędu","błąd formuły","uniknąć błędu"],
+ XLOOKUP:["wyszukaj produkt","odszukaj wartość","znajdź wartość","wyszukaj w tabeli","pobierz cenę"],
+ VLOOKUP:["wyszukiwanie pionowe","wyszukaj pionowo","starszy excel"],
+ INDEX:["wartość z wiersza","wartość z kolumny","wartość według pozycji","indeks"],
+ MATCH:["znajdź pozycję","pozycja wartości","numer pozycji","podaj pozycję"],
+ SUMIF:["suma pod warunkiem","zsumuj sprzedaż według kraju","suma warunkowa","sumuj jeżeli"],
+ SUMIFS:["suma przy wielu warunkach","suma według działu i kraju","wiele kryteriów"],
+ COUNTIF:["zlicz wystąpienia","policz rekordy","policz komórki spełniające warunek","licz jeżeli"],
+ COUNTIFS:["policz według kilku kryteriów","liczba wierszy spełniających dwa warunki"],
+ LEFT:["pierwsze litery","pierwsze cyfry","wyodrębnij początek"],
+ RIGHT:["ostatnie litery","ostatnie cyfry","wyodrębnij koniec"],
+ MID:["wyodrębnij fragment","znaki ze środka","część tekstu"],
+ TRIM:["usuń nadmiarowe spacje","usuń zbędne odstępy","oczyść tekst"],
+ CONCAT:["połącz komórki","połącz dwie kolumny tekstu","złącz tekst","sklej tekst"],
+ UNIQUE:["unikalne wartości","lista bez powtórzeń","usuń duplikaty","bez duplikatów"]
+};
+for(const f of F)f.terms.push(...POLISH_ALIASES[f.id]);
 const normalize=s=>txt(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ł/g,"l").replace(/[^a-z0-9.]+/g," ").trim();
 const byId=id=>F.find(f=>f.id===id);
 const contains=(q,p)=>{const a=normalize(p);return a.includes(" ")||a.includes(".")?(" "+q+" ").includes(" "+a+" "):q.split(" ").some(w=>w===a||(a.length>=5&&w.startsWith(a)))};
@@ -81,76 +110,169 @@ function recommend(query){
  // Exact function names and explicit calls take precedence; don't confuse common words with IF/OR/AND.
  const explicit=F.filter(f=>[f.id,f.pl].some(k=>q===normalize(k)||new RegExp("(^|[^A-Z0-9_])"+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*\\(","i").test(raw)));
  if(explicit.length)return explicit;
- const multi=/(multiple|several|two conditions|two criteria|both|wiele|kilka|dwoch|dwa warunki|dwa kryteria)/.test(q)||(/department|dzial/.test(q)&&/country|kraj|poland|polska/.test(q));
- const sumIntent=/\b(sum|total|sumuj|zsumuj|suma|zsumowac)\b/.test(q);
- const countIntent=/\b(count|how many|policz|ile|zlicz)\b/.test(q);
+ const multi=/(multiple|several|two conditions|two criteria|both|wiele|kilka|kilku|dwoch|dwa warunki|dwa kryteria|kilkoma|wielu|dwoma|trzech|obu)/.test(q)||(/department|dzial/.test(q)&&/country|kraj|poland|polsk/.test(q));
+ const sumIntent=/\b(sum|total|sumuj|zsumuj|suma|sume|sumowac|zsumowac|zesumuj|podsumuj|dodaj)\b/.test(q);
+ const countIntent=/\b(count|how many|policz|ile|zlicz|zliczyc|policzyc|liczbe|liczba)\b/.test(q);
  const conditional=/\b(for|by|where|only|if|condition|criteria|greater than|less than|above|below|over|under|dla|wedlug|tylko|warun|kryteri|wieksz|mniejsz|powyzej|ponizej)/.test(q);
  if(sumIntent&&multi)return [byId("SUMIFS")];
  if(countIntent&&multi)return [byId("COUNTIFS")];
- if(sumIntent&&conditional)return [byId("SUMIF")];
- if(countIntent&&conditional&&!/(non empty|not blank|numeric|numbers|niepust|liczby)/.test(q))return [byId("COUNTIF")];
+ if(sumIntent&&(conditional||/\b(w polsce|z polski|w niemczech|z niemiec|w dziale|z dzialu)\b/.test(q)))return [byId("SUMIF")];
+ if(countIntent&&(conditional||/\b(w polsce|z polski|w dziale|z dzialu)\b/.test(q))&&!/(non empty|not blank|numeric|numbers|niepust|liczb|wypelnion)/.test(q))return [byId("COUNTIF")];
+ // Polish inflections and common descriptions, ranked ahead of generic keywords.
+ if(/(usun|pozbadz sie|wyeliminuj).*(duplikat|powtorzen)|bez duplikat|unikaln|niepowtarzaj/.test(q))return [byId("UNIQUE")];
+ if(/(niepust|wypelnion|zawierajacych dane|komorek z danymi)/.test(q)&&countIntent)return [byId("COUNTA")];
+ if(/(liczb|numerycz)/.test(q)&&countIntent&&!conditional)return [byId("COUNT")];
+ if(/(bled|blad|dzieleni.*zero|dziel.*przez 0)/.test(q)&&/(obsluz|ukryj|zastap|uniknij|zabezpiecz|gdy|jesli|jezeli|blad|bled)/.test(q))return [byId("IFERROR")];
+ if(/(pierwsz|poczatk|z lewej)/.test(q)&&/(znak|liter|tekst|cyfr)/.test(q))return [byId("LEFT")];
+ if(/(ostatni|koncow|koniec|z prawej)/.test(q)&&/(znak|liter|tekst|cyfr)/.test(q))return [byId("RIGHT")];
+ if(/(srodk|srodek|fragment|wytnij)/.test(q)&&/(znak|liter|tekst|cyfr)/.test(q))return [byId("MID")];
+ if(/(spacj|odstep)/.test(q)&&/(usun|zbedn|nadmiar|podwoj|oczysc)/.test(q))return [byId("TRIM")];
+ if(/(polacz|zlacz|sklej|scal)/.test(q)&&/(tekst|imie|nazwisk|ciag|komork)/.test(q))return [byId("CONCAT")];
+ if(/(wiersz.*kolumn|kolumn.*wiersz)/.test(q)&&/(pobierz|zwroc|wartosc|odczytaj)/.test(q))return [byId("INDEX")];
+ if(/(wyszuk|znajdz|odszuk|dopasuj|pobierz|sprawdz)/.test(q)&&/(cene|ceny|cen[ay]|produkt|id|kod|tabel|wartosc|rekord)/.test(q)&&!/(pozycj|numer wiersza|najwyz|najni|maksym|minim|najwie|najmni)/.test(q))return [byId("XLOOKUP")];
+ if(/(oba|wszystkie|obydwa).*(warun|kryteri)/.test(q))return [byId("AND")];
+ if(/(dowolny|chociaz jeden|przynajmniej jeden|co najmniej jeden|ktorykolwiek).*(warun|kryteri)/.test(q))return [byId("OR")];
  const scored=F.map(f=>({f,score:Math.max(0,...f.terms.filter(x=>contains(q,x)).map(x=>normalize(x).split(" ").length*3+Math.min(normalize(x).length,20)/20))})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
  if(!scored.length)return [];
  const top=scored[0].score;return scored.filter(x=>x.score>=top-.2).map(x=>x.f).slice(0,4);
 }
+const UI={
+ EN:{
+ local:"Local · No account required",eyebrow:"Spreadsheet assistant",headline:"Find the right Excel formula.",intro:"Describe your task, understand the solution and try it on an editable example.",library:"Function library",search:"Search functions",sideTip:"Choose a function to explore its formula and practice with live sample data.",question:"What do you want to do in Excel?",placeholder:"e.g. Sum sales for Poland",find:"Find formula",examples:"Example questions",suggested:"Suggested function",guide:"Function guide",formulaLabel:"Example formula",syntax:"English Excel · comma separator",formulaNote:"This formula uses the sample cells below. Replace those references and criteria to fit your own spreadsheet.",example:"Interactive example",reset:"Reset data",edit:"Edit any data cell to recalculate the example.",result:"Calculated result",steps:"How to use it in Excel",footer:"ExcelMentor 1.1 · Independent learning project · Not affiliated with Microsoft",privacy:"Rule-based matching · No AI API · Sample data stays in your browser",language:"Site language",count:"functions",noFunctions:"No matching functions.",copy:"Copy formula",copied:"Copied!",copyStatus:"Formula copied.",copyFail:"Copy unavailable. Select the formula and copy it manually.",checkData:"Check sample data",distinct:"Distinct values · one per line",live:"Live calculation using the example data",sheet:"Editable example spreadsheet",compat:"Compatible with commonly used desktop Excel versions. Formula separators depend on your regional settings.",noMatch:"No supported function confidently matches this request. Try a simpler task or choose a function from the library.",ambiguous:"Your request could match several functions. Select the one you need.",pageTitle:"ExcelMentor — Your personal Excel guide",meta:"Find the right Excel function, understand its formula and practice with editable examples."
+ },
+ PL:{
+ local:"Działa lokalnie · Bez logowania",eyebrow:"Asystent arkuszy kalkulacyjnych",headline:"Znajdź odpowiednią formułę Excela.",intro:"Opisz zadanie, poznaj rozwiązanie i wypróbuj je na edytowalnym przykładzie.",library:"Biblioteka funkcji",search:"Szukaj funkcji",sideTip:"Wybierz funkcję, poznaj jej formułę i przećwicz ją na przykładowych danych.",question:"Co chcesz zrobić w Excelu?",placeholder:"np. Zsumuj sprzedaż dla Polski",find:"Znajdź formułę",examples:"Przykładowe pytania",suggested:"Rekomendowana funkcja",guide:"Opis funkcji",formulaLabel:"Przykładowa formuła",syntax:"Polski Excel · separator: średnik",formulaNote:"Formuła korzysta z komórek w poniższym przykładzie. Dostosuj adresy komórek i kryteria do własnego arkusza.",example:"Interaktywny przykład",reset:"Przywróć dane",edit:"Edytuj dowolną komórkę z danymi, aby przeliczyć wynik.",result:"Wynik obliczeń",steps:"Jak użyć tej funkcji w Excelu",footer:"ExcelMentor 1.1 · Niezależny projekt edukacyjny · Niezwiązany z Microsoft",privacy:"Rozpoznawanie regułowe · Bez API AI · Dane pozostają w przeglądarce",language:"Język strony",count:"funkcji",noFunctions:"Nie znaleziono pasujących funkcji.",copy:"Kopiuj formułę",copied:"Skopiowano!",copyStatus:"Formuła została skopiowana.",copyFail:"Nie udało się skopiować automatycznie. Zaznacz formułę i skopiuj ją ręcznie.",checkData:"Sprawdź dane przykładowe",distinct:"Unikatowe wartości · po jednej w wierszu",live:"Obliczenia na żywo na podstawie danych",sheet:"Edytowalny arkusz przykładowy",compat:"Działa w popularnych wersjach Excela na komputer. Separatory argumentów zależą od ustawień regionalnych.",noMatch:"Nie znaleziono funkcji pasującej do tego polecenia. Spróbuj opisać prostsze zadanie lub wybierz funkcję z biblioteki.",ambiguous:"Twoje polecenie może pasować do kilku funkcji. Wybierz potrzebną funkcję.",pageTitle:"ExcelMentor — Twój osobisty przewodnik po Excelu",meta:"Znajdź odpowiednią funkcję Excela, poznaj jej formułę i ćwicz na edytowalnych przykładach."
+ }
+};
+const EXAMPLES={
+ EN:[["Sum sales by country","Sum sales for Poland"],["Look up a price","Look up a product price"],["Clean text","Remove extra spaces"],["Check a condition","If sales exceed target"]],
+ PL:[["Zsumuj sprzedaż według kraju","Zsumuj sprzedaż dla Polski"],["Wyszukaj cenę","Znajdź cenę produktu"],["Oczyść tekst","Usuń zbędne spacje"],["Sprawdź warunek","Jeśli sprzedaż przekracza cel"]]
+};
+const CATEGORIES={"Calculations":"Obliczenia","Logic":"Funkcje logiczne","Lookup":"Wyszukiwanie","Conditional analysis":"Analiza warunkowa","Text operations":"Operacje na tekście"};
+const HEADERS={"Sales":"Sprzedaż","Values":"Wartości","Entries":"Wpisy","Amount":"Kwota","Target":"Cel","Cost":"Koszt","Revenue":"Przychód","Units":"Sztuki","ID":"ID","Product":"Produkt","Price":"Cena","Country":"Kraj","Department":"Dział","Reference":"Identyfikator","Customer name":"Nazwa klienta","First name":"Imię","Last name":"Nazwisko"};
+const VALUES_PL={"Poland":"Polska","Germany":"Niemcy","France":"Francja","Finance":"Finanse","Keyboard":"Klawiatura","Mouse":"Mysz","Dock":"Stacja dokująca","Mark":"Marek","n/a":"brak danych"};
+const RESULTS_PL={"Met":"Osiągnięty","Below":"Poniżej celu","TRUE":"PRAWDA","FALSE":"FAŁSZ","Not available":"Brak danych","Not found":"Nie znaleziono","Use numeric inputs":"Wpisz wartości liczbowe","#VALUE!":"#ARG!","#N/A":"#N/D!","#DIV/0!":"#DZIEL/0!","#NUM!":"#LICZBA!"};
+// Each lesson is translated completely, with the same cell ranges and calculation.
+const LESSON_PL={
+ SUM:["Dodaj liczby","Sumuje wartości liczbowe w zakresie.",["Wybierz komórkę na wynik.","Użyj funkcji SUMA dla zakresu A2:A5.","Naciśnij Enter, aby dodać wszystkie wartości liczbowe."]],
+ AVERAGE:["Oblicz średnią","Oblicza średnią arytmetyczną wartości liczbowych.",["Wybierz komórkę na wynik.","Wpisz funkcję ŚREDNIA z zakresem A2:A5.","Naciśnij Enter. Puste komórki i tekst w zakresie są pomijane."]],
+ MIN:["Znajdź najmniejszą wartość","Zwraca najmniejszą wartość liczbową w zakresie.",["Wybierz komórkę na wynik.","Wpisz funkcję MIN dla A2:A5.","Naciśnij Enter, aby znaleźć najmniejszą liczbę."]],
+ MAX:["Znajdź największą wartość","Zwraca największą wartość liczbową w zakresie.",["Wybierz komórkę na wynik.","Wpisz funkcję MAX dla A2:A5.","Naciśnij Enter, aby znaleźć największą liczbę."]],
+ COUNT:["Policz liczby","Zlicza komórki zawierające liczby, pomijając tekst i puste komórki.",["Wybierz komórkę na wynik.","Użyj funkcji ILE.LICZB dla A2:A5.","Naciśnij Enter, aby policzyć komórki liczbowe."]],
+ COUNTA:["Policz wypełnione komórki","Zlicza niepuste komórki, w tym tekst i liczby.",["Wybierz komórkę na wynik.","Użyj funkcji ILE.NIEPUSTYCH dla A2:A5.","Naciśnij Enter, aby policzyć wszystkie niepuste komórki."]],
+ ROUND:["Zaokrąglij liczbę","Zaokrągla liczbę do wskazanej liczby miejsc po przecinku.",["Wpisz funkcję ZAOKR z liczbą z komórki A2.","Ustaw liczbę miejsc po przecinku na 2.","W razie potrzeby skopiuj formułę do pozostałych wierszy."]],
+ IF:["Zwróć wynik zależnie od warunku","Sprawdza warunek i zwraca jedną wartość, gdy jest prawdziwy, a drugą, gdy jest fałszywy.",["Porównaj sprzedaż w A2 z celem w B2.","Ustaw wynik przy spełnionym warunku na „Osiągnięty”, a w przeciwnym razie na „Poniżej celu”.","Naciśnij Enter i skopiuj formułę do kolejnych wierszy."]],
+ AND:["Sprawdź, czy wszystkie warunki są spełnione","Zwraca PRAWDA tylko wtedy, gdy wszystkie warunki są prawdziwe.",["Określ pierwszy warunek: sprzedaż co najmniej 10 000.","Określ drugi warunek: koszt najwyżej 5 000.","Połącz warunki funkcją ORAZ."]],
+ OR:["Sprawdź, czy dowolny warunek jest spełniony","Zwraca PRAWDA, gdy przynajmniej jeden warunek jest prawdziwy.",["Określ oba warunki.","Połącz je funkcją LUB.","Wynik to PRAWDA, jeśli przynajmniej jeden z warunków jest spełniony."]],
+ IFERROR:["Obsłuż błąd formuły","Zwraca wartość zastępczą, gdy obliczenie powoduje błąd Excela.",["Utwórz obliczenie A2/B2.","Umieść je w funkcji JEŻELI.BŁĄD.","Ustaw tekst zastępczy na „Brak danych”."]],
+ XLOOKUP:["Znajdź pasującą wartość","Wyszukuje wartość w zakresie i zwraca odpowiadającą jej wartość z innego zakresu.",["Wybierz szukany identyfikator produktu: P03.","Wskaż zakres wyszukiwania A2:A5 i zakres wynikowy C2:C5.","Ustaw tekst zastępczy na „Nie znaleziono”."],"Wymaga nowszej wersji Excela, np. Microsoft 365 lub Excel 2021 i nowszych."],
+ VLOOKUP:["Wyszukaj wartość w pionie","Przeszukuje pierwszą kolumnę tabeli i zwraca wartość z określonej kolumny.",["Wybierz tabelę A2:C5, z identyfikatorami w pierwszej kolumnie.","Podaj 3 jako numer kolumny, aby zwrócić cenę.","Użyj FAŁSZ, aby wymagać dokładnego dopasowania."]],
+ INDEX:["Pobierz wartość z określonej pozycji","Zwraca wartość ze wskazanego wiersza i kolumny w zakresie.",["Wskaż zakres A2:C5.","Podaj wiersz 3 i kolumnę 2 w obrębie zakresu.","Naciśnij Enter, aby zwrócić nazwę produktu."]],
+ MATCH:["Znajdź pozycję wartości","Zwraca względną pozycję pasującej wartości w zakresie.",["Podaj szukaną wartość P03.","Wybierz zakres identyfikatorów A2:A5.","Użyj 0, aby wymagać dokładnego dopasowania."]],
+ SUMIF:["Sumuj wartości spełniające jeden warunek","Sumuje sprzedaż wyłącznie w wierszach spełniających kryterium kraju.",["Wybierz zakres krajów A2:A5.","Wpisz „Polska” jako kryterium.","Wybierz zakres sprzedaży B2:B5 i naciśnij Enter."]],
+ SUMIFS:["Sumuj wartości spełniające wiele warunków","Sumuje wartości tylko wtedy, gdy wszystkie wskazane kryteria są spełnione.",["Zacznij od zakresu sumowania C2:C5.","Dodaj zakres działów A2:A5 i kryterium „IT”.","Dodaj zakres krajów B2:B5 i kryterium „Polska”."]],
+ COUNTIF:["Policz wiersze spełniające jeden warunek","Zlicza komórki spełniające jedno kryterium.",["Wskaż zakres A2:A5.","Ustaw kryterium na „Polska”.","Naciśnij Enter, aby policzyć pasujące wiersze."]],
+ COUNTIFS:["Policz wiersze spełniające wiele warunków","Zlicza wyłącznie wiersze spełniające wszystkie określone kryteria.",["Ustaw pierwszy zakres i kryterium: A2:A5, IT.","Ustaw drugi zakres i kryterium: B2:B5, Polska.","Naciśnij Enter, aby policzyć wiersze spełniające oba warunki."]],
+ LEFT:["Wyodrębnij znaki z początku tekstu","Zwraca określoną liczbę znaków z początku tekstu.",["Wybierz komórkę z tekstem A2.","Ustaw liczbę znaków na 3.","Naciśnij Enter, aby wyodrębnić początek tekstu."]],
+ RIGHT:["Wyodrębnij znaki z końca tekstu","Zwraca określoną liczbę znaków z końca tekstu.",["Wybierz komórkę źródłową A2.","Ustaw liczbę znaków na 3.","Naciśnij Enter, aby wyodrębnić końcówkę."]],
+ MID:["Wyodrębnij fragment ze środka tekstu","Pobiera określoną liczbę znaków, zaczynając od wskazanej pozycji.",["Wybierz komórkę źródłową A2.","Ustaw pozycję początkową na 5 (Excel liczy od 1).","Ustaw liczbę znaków na 4."]],
+ TRIM:["Usuń zbędne spacje","Usuwa zwykłe spacje na początku i końcu tekstu oraz skraca wielokrotne spacje wewnętrzne do jednej.",["Wybierz komórkę zawierającą nieuporządkowany tekst.","Umieść A2 w funkcji USUŃ.ZBĘDNE.ODSTĘPY.","Naciśnij Enter, aby otrzymać oczyszczony tekst."]],
+ CONCAT:["Połącz teksty","Łączy kilka fragmentów tekstu w jeden ciąg znaków.",["Wybierz imię z A2.","Wstaw spację pomiędzy wartościami.","Dodaj B2 za pomocą funkcji ZŁĄCZ.TEKST."],"Funkcja ZŁĄCZ.TEKST wymaga obsługiwanej nowszej wersji Excela. W starszych wersjach można użyć operatora &."],
+ UNIQUE:["Wyświetl unikatowe wartości","Zwraca dynamiczną listę zawierającą każdą różną wartość tylko raz.",["Wybierz pustą komórkę z miejscem na wyniki.","Użyj funkcji UNIKATOWE dla zakresu A2:A5.","Naciśnij Enter. Lista rozleje się na sąsiednie komórki."],"Wymaga wersji z tablicami dynamicznymi, np. Microsoft 365 lub Excel 2021 i nowszych. Zwraca nową listę; nie usuwa wierszy źródłowych."]
+};
+const localizedRows=(f,l)=>f.rows().map(r=>r.map(v=>l==="PL"&&typeof v==="string"&&Object.hasOwn(VALUES_PL,v)?VALUES_PL[v]:v));
+const localizedFormula=(f,l)=>l==="PL"?f.pf.replace(/"(Poland|Met|Below|Not available|Not found)"/g,(_,v)=>'"'+(VALUES_PL[v]||RESULTS_PL[v])+'"'):f.en;
+function localizedCalc(f,r,l){
+ if(l==="EN")return f.calc(r);
+ const match=(row,i)=>equal(row[i],"Polska");
+ switch(f.id){
+  case "SUMIF":return sum(r.filter(x=>match(x,0)).map(x=>n(x[1])));
+  case "SUMIFS":return sum(r.filter(x=>equal(x[0],"IT")&&match(x,1)).map(x=>n(x[2])));
+  case "COUNTIF":return r.filter(x=>match(x,0)).length;
+  case "COUNTIFS":return r.filter(x=>equal(x[0],"IT")&&match(x,1)).length;
+  default:{const value=f.calc(r);return typeof value==="string"&&Object.hasOwn(RESULTS_PL,value)&&["IF","AND","OR","IFERROR","XLOOKUP","VLOOKUP","MATCH","AVERAGE","ROUND"].includes(f.id)?RESULTS_PL[value]:value;}
+ }
+}
+const localizedFormat=(v,l)=>typeof v==="number"?(Number.isFinite(v)?new Intl.NumberFormat(l==="PL"?"pl-PL":"en-US",{maximumFractionDigits:10}).format(v):l==="PL"?"#LICZBA!":"#NUM!"):Array.isArray(v)?v.map(x=>localizedFormat(x,l)).join("\n"):txt(v);
+const inputDisplay=(v,l)=>l==="PL"&&numeric(v)?txt(v).replace(".",","):txt(v);
+const inputValue=(v,l)=>l==="PL"&&/^[+-]?\d+,\d+$/.test(v.trim())?v.trim().replace(",","."):v;
 const $=id=>document.getElementById(id);
-let current=byId("SUMIF"),data=current.rows(),lang="EN";
+let lang="EN";try{const stored=localStorage.getItem("excelmentor.language");if(stored==="PL"||stored==="EN")lang=stored;}catch{}
+let current=byId("SUMIF"),data=localizedRows(current,lang),edited=new Set(),labelKey="suggested",feedbackFns=null;
+const tr=k=>UI[lang][k];
+const fTitle=f=>lang==="PL"?LESSON_PL[f.id][0]:f.title;
+const fName=f=>lang==="PL"?f.pl:f.id;
+const headers=()=>current.headers.map(v=>lang==="PL"?HEADERS[v]||v:v);
 const cellEl=(tag,content,cls)=>{const e=document.createElement(tag);e.textContent=content;if(cls)e.className=cls;return e};
 function showLibrary(){
  const filter=normalize($("filter").value),root=$("library");root.replaceChildren();
- const selected=F.filter(f=>!filter||normalize(f.id+" "+f.pl+" "+f.title+" "+f.cat).includes(filter));
+ const selected=F.filter(f=>!filter||normalize(f.id+" "+f.pl+" "+f.title+" "+f.cat+" "+LESSON_PL[f.id][0]+" "+CATEGORIES[f.cat]).includes(filter));
  for(const cat of [...new Set(F.map(f=>f.cat))]){
   const list=selected.filter(f=>f.cat===cat);if(!list.length)continue;
-  root.append(cellEl("p",cat,"category"));
+  root.append(cellEl("p",lang==="PL"?CATEGORIES[cat]:cat,"category"));
   const grp=cellEl("div","","function-list");
-  for(const f of list){const b=cellEl("button",f.id,"fn"+(f.id===current.id?" active":""));b.type="button";b.title=f.title;b.setAttribute("aria-label",f.id+" — "+f.title);b.addEventListener("click",()=>{clearFeedback();show(f,"Function guide");});grp.append(b)}root.append(grp);
+  for(const f of list){const b=cellEl("button",fName(f),"fn"+(f.id===current.id?" active":""));b.type="button";b.title=fTitle(f);b.setAttribute("aria-label",fName(f)+" — "+fTitle(f));b.addEventListener("click",()=>{clearFeedback();show(f,"guide");});grp.append(b)}root.append(grp);
  }
- if(!selected.length)root.append(cellEl("p","No matching functions.","muted"));
- $("count").textContent=F.length+" functions";
+ if(!selected.length)root.append(cellEl("p",tr("noFunctions"),"muted"));
+ $("count").textContent=F.length+" "+tr("count");
 }
-function formula(){return lang==="PL"?current.pf:current.en}
+function formula(){return localizedFormula(current,lang)}
 function updateFormula(){
- $("formula").textContent=formula();$("syntax-language").textContent=lang==="PL"?"Polish Excel · semicolon separator":"English Excel · comma separator";
+ $("formula").textContent=formula();$("syntax-language").textContent=tr("syntax");
  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
- $("copy-status").textContent="";$("copy").textContent="Copy formula";
+ $("copy-status").textContent="";$("copy").textContent=tr("copy");
 }
 function updateResult(){
- try{$("result").textContent=format(current.calc(data));}
- catch{$("result").textContent="Check sample data";}
- $("result-detail").textContent=current.id==="UNIQUE"?"Distinct values · one per line":"Live calculation using the example data";
+ try{$("result").textContent=localizedFormat(localizedCalc(current,data,lang),lang);}
+ catch{$("result").textContent=tr("checkData");}
+ $("result-detail").textContent=tr(current.id==="UNIQUE"?"distinct":"live");
 }
 function showTable(){
- const t=$("sheet");t.replaceChildren();
+ const t=$("sheet");t.replaceChildren();const hs=headers();
  const head=document.createElement("thead"),letters=document.createElement("tr");letters.append(cellEl("th",""));
- current.headers.forEach((_,i)=>letters.append(cellEl("th",String.fromCharCode(65+i))));head.append(letters);t.append(head);
- const body=document.createElement("tbody"),h=document.createElement("tr");h.append(cellEl("th","1","rownum"));current.headers.forEach(v=>h.append(cellEl("th",v,"colhead")));body.append(h);
+ hs.forEach((_,i)=>letters.append(cellEl("th",String.fromCharCode(65+i))));head.append(letters);t.append(head);
+ const body=document.createElement("tbody"),h=document.createElement("tr");h.append(cellEl("th","1","rownum"));hs.forEach(v=>h.append(cellEl("th",v,"colhead")));body.append(h);
  data.forEach((row,i)=>{const tr=document.createElement("tr");tr.append(cellEl("th",String(i+2),"rownum"));
- row.forEach((value,j)=>{const td=document.createElement("td"),inp=document.createElement("input");inp.className="cell"+(numeric(value)?" numeric":"");inp.value=txt(value);inp.maxLength=100;inp.setAttribute("aria-label",String.fromCharCode(65+j)+(i+2)+" "+current.headers[j]);inp.addEventListener("input",()=>{data[i][j]=inp.value;inp.classList.toggle("numeric",numeric(inp.value));updateResult()});td.append(inp);tr.append(td)});body.append(tr)});t.append(body);
+ row.forEach((value,j)=>{const td=document.createElement("td"),inp=document.createElement("input");inp.className="cell"+(numeric(value)?" numeric":"");inp.value=inputDisplay(value,lang);inp.maxLength=100;inp.setAttribute("aria-label",String.fromCharCode(65+j)+(i+2)+" "+hs[j]);inp.addEventListener("input",()=>{data[i][j]=inputValue(inp.value,lang);edited.add(i+":"+j);inp.classList.toggle("numeric",numeric(data[i][j]));updateResult()});td.append(inp);tr.append(td)});body.append(tr)});t.append(body);
 }
-function show(f,label="Suggested function"){
- current=f;data=f.rows();$("recommendation").textContent=label;$("function-name").textContent=f.id;$("function-subtitle").textContent=f.title;$("description").textContent=f.desc;$("steps").replaceChildren(...f.steps.map(x=>cellEl("li",x)));
- $("compat").textContent=f.extra||"Compatible with commonly used desktop Excel versions. Formula separators depend on your regional settings.";
+function renderAnswer(){
+ const p=LESSON_PL[current.id];
+ $("recommendation").textContent=tr(labelKey);$("function-name").textContent=fName(current);$("function-subtitle").textContent=fTitle(current);$("description").textContent=lang==="PL"?p[1]:current.desc;
+ $("steps").replaceChildren(...(lang==="PL"?p[2]:current.steps).map(x=>cellEl("li",x)));
+ $("compat").textContent=(lang==="PL"?p[3]:current.extra)||tr("compat");
  updateFormula();showTable();updateResult();showLibrary();
 }
-function clearFeedback(){$("feedback").hidden=true;$("feedback").replaceChildren()}
-function submit(q){
- clearFeedback();const found=recommend(q);
- if(found.length===1){show(found[0]);return}
- const box=$("feedback");box.hidden=false;
- if(!found.length){box.append(cellEl("p","No supported function confidently matches this request. Try a simpler task or choose a function from the library."));return}
- box.append(cellEl("p","Your request could match several functions. Select the one you need."));
- found.forEach(f=>{const b=cellEl("button",f.id+" — "+f.title,"small");b.addEventListener("click",()=>{clearFeedback();show(f)});box.append(b)})
+function show(f,label="suggested"){current=f;data=localizedRows(f,lang);edited.clear();labelKey=label;renderAnswer()}
+function clearFeedback(){feedbackFns=null;$("feedback").hidden=true;$("feedback").replaceChildren()}
+function renderFeedback(){
+ const box=$("feedback");box.replaceChildren();box.hidden=feedbackFns===null;
+ if(feedbackFns===null)return;
+ if(!feedbackFns.length){box.append(cellEl("p",tr("noMatch")));return}
+ box.append(cellEl("p",tr("ambiguous")));
+ feedbackFns.forEach(f=>{const b=cellEl("button",fName(f)+" — "+fTitle(f),"small");b.addEventListener("click",()=>{clearFeedback();show(f)});box.append(b)})
+}
+function submit(q){clearFeedback();const found=recommend(q);if(found.length===1){show(found[0]);return}feedbackFns=found;renderFeedback()}
+function applyLanguage(next){
+ if(next!==lang){const fresh=localizedRows(current,next);data=data.map((row,i)=>row.map((v,j)=>edited.has(i+":"+j)?v:fresh[i][j]));lang=next;}
+ try{localStorage.setItem("excelmentor.language",lang)}catch{}
+ document.documentElement.lang=lang.toLowerCase();document.title=tr("pageTitle");document.querySelector('meta[name="description"]').content=tr("meta");
+ document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=tr(el.dataset.i)});
+ $("query").placeholder=tr("placeholder");$("filter").placeholder=tr("search")+"…";
+ $("side").setAttribute("aria-label",tr("library"));$("language").setAttribute("aria-label",tr("language"));$("samples").setAttribute("aria-label",tr("examples"));$("sheet").setAttribute("aria-label",tr("sheet"));
+ document.querySelectorAll("[data-example]").forEach(b=>{b.textContent=EXAMPLES[lang][Number(b.dataset.example)][0]});
+ renderAnswer();renderFeedback();
 }
 $("ask-form").addEventListener("submit",e=>{e.preventDefault();submit($("query").value)});
-document.querySelectorAll("[data-query]").forEach(b=>b.addEventListener("click",()=>{$("query").value=b.dataset.query;submit(b.dataset.query)}));
-document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;updateFormula()}));
+document.querySelectorAll("[data-example]").forEach(b=>b.addEventListener("click",()=>{const q=EXAMPLES[lang][Number(b.dataset.example)][1];$("query").value=q;submit(q)}));
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{if(b.dataset.lang!==lang)applyLanguage(b.dataset.lang)}));
 $("filter").addEventListener("input",showLibrary);
-$("reset").addEventListener("click",()=>{data=current.rows();showTable();updateResult()});
+$("reset").addEventListener("click",()=>{data=localizedRows(current,lang);edited.clear();showTable();updateResult()});
 $("copy").addEventListener("click",async()=>{
- try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(formula());else{const t=document.createElement("textarea");t.value=formula();t.style.position="fixed";t.style.opacity="0";document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy failed")} $("copy").textContent="Copied!";$("copy-status").textContent="Formula copied."}
- catch{$("copy-status").textContent="Copy unavailable. Select the formula and copy it manually."}
+ const copiedFormula=formula();
+ try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(copiedFormula);else{const t=document.createElement("textarea");t.value=copiedFormula;t.style.position="fixed";t.style.opacity="0";document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy failed")} $("copy").textContent=tr("copied");$("copy-status").textContent=tr("copyStatus")}
+ catch{$("copy-status").textContent=tr("copyFail")}
 });
-show(current);
+applyLanguage(lang);
 </script>
 </body>
 </html>
