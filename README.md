@@ -1,4 +1,4 @@
-# ExcelMentor 1.2
+# ExcelMentor 1.2.1
 
 **[Open the live application](https://witold-czarny.github.io/excelmentor/)**
 
