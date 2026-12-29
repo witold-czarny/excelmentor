@@ -276,7 +276,7 @@ $("copy").addEventListener("click",async()=>{
 });
 // Practice datasets and challenges are entirely fictional.
 const bi=(en,pl)=>({EN:en,PL:pl});
-const sheetTask=(n,level,title,task,hint,headers,rows,formulas,expected)=>({id:"s"+String(n).padStart(2,"0"),kind:"clean",level,title,task,hint,headers,rows:rows.map(r=>[...r,...formulas.map(()=> "")]),sourceCols:headers.length-formulas.length,formulas,expected});
+const sheetTask=(n,level,title,task,hint,headers,rows,formulas,expected)=>({id:"dc"+String(n).padStart(2,"0"),kind:"clean",level,title,task,hint,headers,rows:rows.map(r=>[...r,...formulas.map(()=> "")]),sourceCols:headers.length-formulas.length,formulas,expected});
 const CL=[
 sheetTask(1,1,bi("Clean customer names","Oczyść nazwy klientów"),bi("In C2:C7, use a formula to eliminate leading, trailing and repeated spaces from customer names in column B.","W C2:C7 użyj formuły, która usuwa zbędne spacje z nazw klientów w kolumnie B."),bi("TRIM removes excess ordinary spaces. Start in C2, referencing B2; then fill down.","USUŃ.ZBĘDNE.ODSTĘPY usuwa nadmiarowe zwykłe spacje. Zacznij w C2, odwołując się do B2, a potem skopiuj w dół."),[bi("ID","ID"),bi("Raw name","Nazwa źródłowa"),bi("Clean name","Czysta nazwa")],[["C01","  Anna   Fox"],["C02","Mia Reed  "],["C03","   Sam Lake "],["C04","Ewa  Gray"],["C05","  Leo   Park  "],["C06","Noah Kent"]],[bi("=TRIM(B2)","=USUŃ.ZBĘDNE.ODSTĘPY(B2)")],[["Anna Fox"],["Mia Reed"],["Sam Lake"],["Ewa Gray"],["Leo Park"],["Noah Kent"]]),
 sheetTask(2,1,bi("Standardize country codes","Ujednolić kody krajów"),bi("In C2:C7, make every country code uppercase.","W C2:C7 zamień wszystkie kody krajów na wielkie litery."),bi("Use UPPER, referencing B2.","Użyj LITERY.WIELKIE, odwołując się do B2."),[bi("ID","ID"),bi("Country","Kraj"),bi("Clean code","Czysty kod")],[["C01","pl"],["C02","De"],["C03","PL"],["C04","fr"],["C05","cZ"],["C06","se"]],[bi("=UPPER(B2)","=LITERY.WIELKIE(B2)")],[["PL"],["DE"],["PL"],["FR"],["CZ"],["SE"]]),
@@ -394,7 +394,7 @@ const PT={
 };
 const pt=k=>PT[lang][k]||k,loc=x=>x[lang];
 const ALL_P=[...CL,...BC],taskMap=Object.fromEntries(ALL_P.map(x=>[x.id,x]));
-let modeP="guide",filtersP={clean:{level:"all",category:"all"},case:{level:"all",category:"all"}},selectedP={clean:"s01",case:"f01"},sessionsP={},progressP={};
+let modeP="guide",filtersP={clean:{level:"all",category:"all"},case:{level:"all",category:"all"}},selectedP={clean:"dc01",case:"f01"},sessionsP={},progressP={};
 try{const saved=JSON.parse(localStorage.getItem("excelmentor.practice.v1")||"{}");if(saved&&typeof saved==="object")for(const [id,value] of Object.entries(saved)){if(taskMap[id]&&["clean","number","formula"].includes(value))progressP[id]=value}}catch{}
 const pCurrent=()=>taskMap[selectedP[modeP]];
 function pSession(task){if(!sessionsP[task.id])sessionsP[task.id]={rows:task.kind==="clean"?copyRows(task.rows):null,undo:[],answer:"",feedback:null,hint:false,solution:false,operation:"trim",column:0};return sessionsP[task.id]}
