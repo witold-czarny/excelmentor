@@ -1,24 +1,25 @@
-# ExcelMentor 1.2.2
+# ExcelMentor 1.3
 
 **[Open the live application](https://witold-czarny.github.io/excelmentor/)**
 
-An independent spreadsheet learning assistant for students and junior business or financial analysts.
+An independent spreadsheet learning assistant for students and junior business or financial analysts. Describe your spreadsheet task in plain language, discover a suitable Excel function, copy its formula and practice on editable sample data.
 
 ## Features
-- A bilingual Polish/English formula guide with 25 functions, editable live examples and rule-based task matching.
-- Screenshot Assistant: upload, paste or drag a PNG/JPEG/WebP screenshot, then perform local OCR.
-- Suggest column letters and first/last data rows from visible Excel headers. Review and correct the references before generating a formula.
-- Screenshot-specific formula generation for common calculations: profit, margin, growth, share of total, sum, average, minimum, maximum, counts, conditional sum/count, lookup, a threshold, text cleanup/concatenation and distinct values.
-- Copy formulas in Polish or English and see instructions for applying them in Excel.
-- If a task is outside the supported rules, suggest relevant lessons rather than fabricate a tailored formula.
+- A bilingual Polish/English interface and Excel formulas with typical local separators.
+- Rule-based task recognition in both languages and direct function-name search.
+- A searchable library of 25 functions: SUM, AVERAGE, MIN, MAX, COUNT, COUNTA, ROUND, IF, AND, OR, IFERROR, XLOOKUP, VLOOKUP, INDEX, MATCH, SUMIF, SUMIFS, COUNTIF, COUNTIFS, LEFT, RIGHT, MID, TRIM, CONCAT, UNIQUE.
+- Interactive examples with editable cells and instant recalculation.
+- Practical step-by-step explanations, formula copying, reset, and alternative choices for ambiguous requests.
 
 ## Run
-The formula guide is self-contained; for OCR, serve all repository files over HTTP(S) (for example via GitHub Pages or a local static web server). No paid AI API, account or backend is needed. The OCR engine, WebAssembly core and English recognition model are distributed alongside the app; screenshots and descriptions are processed in the browser, not uploaded. The first OCR run loads approximately 7 MB of assets from the same origin. 
+Open `index.html` in a modern browser or visit the GitHub Pages link. The current application is self-contained: no account, dependencies or API key are needed.
+
+## How it works
+HTML, CSS and native JavaScript power the formula guide. The local matcher uses phrase rules and a ranking heuristic. It is not a generative AI model. The site does not send entered problems or sample data to an external service.
 
 ## Limitations
-Tesseract OCR uses an English model; Polish diacritics may be imperfect. Clear, cropped screenshots with Excel letters and row numbers work best. Automatic extraction may fail on complex layouts, merged cells, clipped headers or small text. Always confirm source references and column assignments. Manually entered references are supported when extraction fails. The formula generator is deterministic, not a generative AI model; only listed operations are supported. Formula separators depend on Excel's regional settings; XLOOKUP and UNIQUE require recent Excel versions. Calculations are not an Excel workbook engine. Sample data and screenshots remain local; hosting providers may log ordinary asset requests.
+Recognition is limited to the supported functions and phrases. Examples use fixed ranges and criteria which must be adapted to a real spreadsheet. The live calculators demonstrate specific Excel operations rather than reproduce the entire Excel calculation engine. Formula names and separators depend on the Excel language and regional settings, and newer functions require compatible Excel versions. Clipboard access depends on browser permission.
 
-## Third-party software
-Tesseract.js 7.0.0, Tesseract.js-core and the English tessdata-fast model are distributed under their licenses; see OCR-LICENSE.md and the bundled license notices.
+The experimental screenshot OCR mode from versions 1.2–1.2.2 has been withdrawn; any previously bundled OCR assets are no longer loaded or used by the app.
 
 Independent educational project, not affiliated with Microsoft. Excel is a Microsoft trademark.
