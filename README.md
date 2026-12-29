@@ -1,25 +1,24 @@
-# ExcelMentor 1.3
+# ExcelMentor 2.0
 
 **[Open the live application](https://witold-czarny.github.io/excelmentor/)**
 
-An independent spreadsheet learning assistant for students and junior business or financial analysts. Describe your spreadsheet task in plain language, discover a suitable Excel function, copy its formula and practice on editable sample data.
+An independent, bilingual learning tool for students and junior business/financial analysts. All datasets are fictional.
 
-## Features
-- A bilingual Polish/English interface and Excel formulas with typical local separators.
-- Rule-based task recognition in both languages and direct function-name search.
-- A searchable library of 25 functions: SUM, AVERAGE, MIN, MAX, COUNT, COUNTA, ROUND, IF, AND, OR, IFERROR, XLOOKUP, VLOOKUP, INDEX, MATCH, SUMIF, SUMIFS, COUNTIF, COUNTIFS, LEFT, RIGHT, MID, TRIM, CONCAT, UNIQUE.
-- Interactive examples with editable cells and instant recalculation.
-- Practical step-by-step explanations, formula copying, reset, and alternative choices for ambiguous requests.
+## Modules
+
+- **Formula Guide:** 25 Excel functions, Polish/English formula examples, search, rule-based task matching, editable demonstration cells, instructions and formula copying.
+- **Data Cleaning Lab:** 10 tasks with editable tables, nine cleaning operations, undo, reset, hints, worked solutions, row-level feedback and CSV export. Exercises cover whitespace, case consistency, duplicates, numeric conversion, dates, missing data, text splitting, email normalization, invalid quantities and a combined sales-cleaning case.
+- **Business Case Academy:** 20 practical exercises (5 each in financial analysis, sales, HR and supply chain). Enter an Excel formula or numeric answer, check your result, get hints, see a worked solution and download the original dataset as CSV.
+- Three difficulty levels, category and level filters, progress stored locally on the browser and Polish/English interface available from all modules.
 
 ## Run
-Open `index.html` in a modern browser or visit the GitHub Pages link. The current application is self-contained: no account, dependencies or API key are needed.
 
-## How it works
-HTML, CSS and native JavaScript power the formula guide. The local matcher uses phrase rules and a ranking heuristic. It is not a generative AI model. The site does not send entered problems or sample data to an external service.
+Open `index.html` in a modern browser or visit the GitHub Pages link. The app is self-contained HTML/CSS/JavaScript with no account, dependencies or API key. Problems, edited values and progress are not transmitted to external services.
 
-## Limitations
-Recognition is limited to the supported functions and phrases. Examples use fixed ranges and criteria which must be adapted to a real spreadsheet. The live calculators demonstrate specific Excel operations rather than reproduce the entire Excel calculation engine. Formula names and separators depend on the Excel language and regional settings, and newer functions require compatible Excel versions. Clipboard access depends on browser permission.
+## Implementation and limits
 
-The experimental screenshot OCR mode from versions 1.2–1.2.2 has been withdrawn; any previously bundled OCR assets are no longer loaded or used by the app.
+The formula guide uses a deterministic phrase matcher. Practice cases use an intentionally limited local parser (no dynamic code execution), covering basic arithmetic, cell references, ranges and common functions such as SUM, AVERAGE, MIN, MAX, COUNT, COUNTA, SUMIF/SUMIFS, COUNTIF/COUNTIFS, XLOOKUP, IF and ROUND using English or Polish names. The checker compares the result for the given dataset, not general formula correctness. It is not a full Excel calculation engine. Other formulas can be practiced separately in desktop Excel with the CSV download. Numeric answers are accepted. For percentage questions, enter a percentage with the % symbol or a formula that returns the corresponding decimal ratio.
+
+Data-cleaning grading compares the complete expected rows, independent of order; it accepts numeric equivalents for designated numeric fields. Hints and revealed solutions do not automatically mark exercises complete. Progress is local; current exercise edits are temporary. Earlier repository OCR assets from the withdrawn experiment are not loaded or used.
 
 Independent educational project, not affiliated with Microsoft. Excel is a Microsoft trademark.
